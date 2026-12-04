@@ -1,6 +1,4 @@
-Java je u **Languages**, a Spring Boot i Hibernate u **Tools & Technologies**. Sve ostalo je ostalo isto.
 
-```html
 <h2 align="center">Languages</h2>
 
 <div align="center">
@@ -65,4 +63,3 @@ Java je u **Languages**, a Spring Boot i Hibernate u **Tools & Technologies**. S
 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="56" alt="git logo" title="Git" />
 </div>
-```
