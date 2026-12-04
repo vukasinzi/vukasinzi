@@ -1,7 +1,13 @@
+Java je u **Languages**, a Spring Boot i Hibernate u **Tools & Technologies**. Sve ostalo je ostalo isto.
+
+```html
 <h2 align="center">Languages</h2>
 
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="56" alt="csharp logo" title="C#" />
+  <img width="12" />
+
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="56" alt="java logo" title="Java" />
   <img width="12" />
 
   <img src="https://upload.wikimedia.org/wikipedia/commons/1/18/C_Programming_Language.svg" height="56" alt="c logo" title="C" />
@@ -36,6 +42,12 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="56" alt="dotnet logo" title=".NET / ASP.NET Core" />
   <img width="12" />
 
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="56" alt="spring boot logo" title="Spring Boot" />
+  <img width="12" />
+
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/hibernate/hibernate-original.svg" height="56" alt="hibernate logo" title="Hibernate" />
+  <img width="12" />
+
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="56" alt="postgresql logo" title="PostgreSQL" />
   <img width="12" />
 
@@ -53,3 +65,4 @@
 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="56" alt="git logo" title="Git" />
 </div>
+```
